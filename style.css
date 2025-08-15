@@ -1,0 +1,13 @@
+body {
+    text-align: center;
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+#container {
+    background-color: lightcoral;
+    width: 50%;
+    height: 90px;
+    border: 1px solid black;
+    margin-left: 25%;
+}
